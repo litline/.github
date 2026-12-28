@@ -1,12 +1,12 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/litline/.github/main/profile/assets/hero-dark.svg">
-    <img alt="Litline: apps for your own server. The logo turns into Bia, Vitral and Block IO, and only the line of that app stays lit" src="https://raw.githubusercontent.com/litline/.github/main/profile/assets/hero-light.svg" width="100%">
+    <img alt="Litline: apps for your own server. The logo turns into Bia, Vitral, Block IO and Surco, and only the line of that app stays lit" src="https://raw.githubusercontent.com/litline/.github/main/profile/assets/hero-light.svg" width="100%">
   </picture>
 </p>
 
-**Litline** is a small family of apps for your own server: one for your accounts, one for your files
-and one that keeps them safe on disk. They share a look: fine lines on a case with no color, and
+**Litline** is a small family of apps for your own server: one for your accounts, one for your files,
+one that keeps them safe on disk and one for your music. They share a look: fine lines on a case with no color, and
 one lit color for each app.
 
 <table>
@@ -35,6 +35,15 @@ one lit color for each app.
       <p><b><a href="https://github.com/litline/block-io">Block IO</a></b> is a storage engine made to not lose anything when the power goes, and to not save twice what it already has.<br><a href="https://github.com/litline/block-io#-quick-start">Quick start</a> · <a href="https://hub.docker.com/r/xutyxd/block-io">Docker</a></p>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/litline/surco"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/litline/.github/main/profile/assets/surco-dark.svg">
+        <img alt="Surco: music by invitation" src="https://raw.githubusercontent.com/litline/.github/main/profile/assets/surco-light.svg" width="100%">
+      </picture></a>
+      <p><b><a href="https://github.com/litline/surco">Surco</a></b> is a music player for your own records, on your own server and for the people you choose. The lit line is what is playing.<br><a href="https://litline.github.io/design/?path=/story/pages-surco--home">Screens</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <a href="https://github.com/litline/design"><picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/litline/.github/main/profile/assets/design-dark.svg">
         <img alt="Design: the lines of Litline" src="https://raw.githubusercontent.com/litline/.github/main/profile/assets/design-light.svg" width="100%">
@@ -47,10 +56,10 @@ one lit color for each app.
 ## Better together
 
 <p align="center">
-  <img alt="A file goes through the three apps: Bia checks who you are, Vitral knows what each file is, and Block IO keeps the bytes" src="https://raw.githubusercontent.com/litline/.github/main/profile/assets/together.svg" width="100%">
+  <img alt="A song goes through the four apps: Bia checks who you are, Vitral knows what each file is, Block IO keeps the bytes, and Surco plays the music" src="https://raw.githubusercontent.com/litline/.github/main/profile/assets/together.svg" width="100%">
 </p>
 
-Vitral needs the other two: Bia for the accounts, and Block IO for the bytes. Bia and Block IO also work on their own.
+Vitral needs Bia for the accounts and Block IO for the bytes, and Surco keeps its music in Vitral. Bia and Block IO also work on their own.
 
 <p align="center">
   Made with ☕ by <a href="https://github.com/xutyxd">XutyXD</a>
